@@ -1,0 +1,181 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram id="w09-0" name="01 Choice">
+    <mxGraphModel dx="1561" dy="852" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;" value="CIT 140 Week 9 — 01 Choice" vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;" value="Name the archive problem and boundary. Compare approaches A and B against needs and limits. Choose one and explain a tradeoff." vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ejqlSkc04GnjDK7YHUzu-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Problem: An archive request can be handed to a runner before staff confirm its destination and reference code. Staff then spend time locating the request or asking for corrections. No measured error rate or service-time baseline is supplied.&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="290" x="90" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ejqlSkc04GnjDK7YHUzu-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Boundary: Receiving a request at the service desk through delivery to the correct keeper, or return to the requester for clarification. Retrieving archive contents, payments and replacing archive machinery are outside this design.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="290" x="460" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ejqlSkc04GnjDK7YHUzu-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Approach A: Retain the spreadsheet and paper handoff; propose explicit fields, staff checks, status rules and a clearer delivery acknowledgment. Staff know the tool. Repeated manual checks and coordination remain part of this approach.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="290" x="110" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ejqlSkc04GnjDK7YHUzu-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#82b366;fillColor=#d5e8d4;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Approach B: Show a form, review/status view and correction state backed by a shared request record. It could guide entry and limit what each role sees. It would require implementation, training and support that have not yet been approved.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="290" x="530" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="ejqlSkc04GnjDK7YHUzu-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=#FF6666;align=center;verticalAlign=middle;rounded=0;fontColor=#FFFFFF;fontStyle=1;fontSize=14;rotation=-30;" value="PICKED" vertex="1">
+          <mxGeometry height="30" width="60" x="80" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="ejqlSkc04GnjDK7YHUzu-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;A tradeoff is that the service must continue during any future transition; the existing directory remains the reference source; contact details stay at the desk; users must understand instructions without color alone; keyboard access is needed for any interface. No cost, time-saving measurement, vendor contract or automatic directory integration has been supplied. Compare the known tradeoffs without inventing those facts.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="500" x="90" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="ejqlSkc04GnjDK7YHUzu-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;strokeWidth=4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="720" as="sourcePoint" />
+            <mxPoint x="90" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="w09-1" name="02 Design">
+    <mxGraphModel dx="1635" dy="892" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;" value="CIT 140 Week 9 — 02 Design" vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;" value="Proposed model OR prototype. Add roles, information, labeled decisions/states, normal route, clarification and correction route. Include a text route description." vertex="1">
+          <mxGeometry height="60" width="1000" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Start" vertex="1">
+          <mxGeometry height="80" width="120" x="20" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Record Request: ID" vertex="1">
+          <mxGeometry height="30" width="130" x="230" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Requester" vertex="1">
+          <mxGeometry height="30" width="130" x="230" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Contact" vertex="1">
+          <mxGeometry height="30" width="130" x="230" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Reference" vertex="1">
+          <mxGeometry height="30" width="130" x="230" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Destination" vertex="1">
+          <mxGeometry height="30" width="130" x="230" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Summary" vertex="1">
+          <mxGeometry height="30" width="130" x="230" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-8" edge="1" parent="1" source="TKLcTT8qXM-LV1po4xnR-1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="TKLcTT8qXM-LV1po4xnR-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="140" y="380" as="sourcePoint" />
+            <mxPoint x="190" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Complete?" vertex="1">
+          <mxGeometry height="80" width="120" x="470" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-10" edge="1" parent="1" source="TKLcTT8qXM-LV1po4xnR-4" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="TKLcTT8qXM-LV1po4xnR-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="280" as="sourcePoint" />
+            <mxPoint x="490" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Need clarification" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-12" edge="1" parent="1" source="TKLcTT8qXM-LV1po4xnR-9" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="TKLcTT8qXM-LV1po4xnR-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620" y="400" as="sourcePoint" />
+            <mxPoint x="670" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NO" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Complete" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-15" edge="1" parent="1" source="TKLcTT8qXM-LV1po4xnR-9" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="TKLcTT8qXM-LV1po4xnR-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620" y="400" as="sourcePoint" />
+            <mxPoint x="670" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="YES" vertex="1">
+          <mxGeometry height="30" width="60" x="630" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Keeper receives the slip" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Keeper acknowledges receipt" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-19" edge="1" parent="1" source="TKLcTT8qXM-LV1po4xnR-17" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="TKLcTT8qXM-LV1po4xnR-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="460" as="sourcePoint" />
+            <mxPoint x="830" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-20" edge="1" parent="1" source="TKLcTT8qXM-LV1po4xnR-18" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="TKLcTT8qXM-LV1po4xnR-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="680" y="600" as="sourcePoint" />
+            <mxPoint x="730" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKLcTT8qXM-LV1po4xnR-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;1. The requester gives a paper slip to the desk clerk: name, contact, archive reference, destination and request summary.&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;2. The clerk copies the slip into a shared spread&lt;/font&gt;&lt;font size=&quot;3&quot;&gt;sheet register. A row number identifies the entry. The register has no required-field checks.&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;3. The clerk marks the paper slip with a seal and puts it in the outgoing tray. The runner chooses a destination from the slip.&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;4. The destination keeper receives the slip. If information is missing or wrong, the keeper sends it back to the desk. The desk asks the requester to clarify it.&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;5. The desk updates a free-text status when someone reports delivery or return. Updates do not consistently name the staff member or time.&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="330" width="430" x="80" y="450" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="w09-2" name="03 Traceability">
+    <mxGraphModel dx="1451" dy="792" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;" value="CIT 140 Week 9 — 03 Traceability" vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;" value="For EACH AR-01 through AR-06: source / design element or page / reason / proposed check. Explain current vs proposed, data quality and role access." vertex="1">
+          <mxGeometry height="60" width="1000" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="scLUNozHsB649Vy63F3a-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;AR-01 · Must&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Owner/source:&lt;/b&gt; Desk clerk · W09-S02/S01&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Each request has an ID and a record of requester, contact, reference, destination and summary.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Design Element: &lt;/b&gt;Record Request&lt;/div&gt;&lt;div&gt;&lt;b&gt;Proposed check:&lt;/b&gt; N01 has all six fields. Staff can use the ID to find the same request after a handoff.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Reason: &lt;/b&gt;Separating them makes it more difficult and easier to lose.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="500" x="10" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="scLUNozHsB649Vy63F3a-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;AR-02 · Must&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Owner/source:&lt;/b&gt; Desk clerk · W09-S02/S01&lt;/div&gt;&lt;div&gt;Check required information and the reference-to-destination directory before dispatch. Missing or conflicting information goes to clarification.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Design Element: &lt;/b&gt;Complete Destination&lt;/div&gt;&lt;div&gt;&lt;b&gt;Proposed check:&lt;/b&gt; E01 cannot be marked ready for dispatch while its destination is blank and its reference is unknown. Show the next action and how a correction is recorded.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Reason:&amp;nbsp;&lt;/b&gt;&amp;nbsp;&lt;span style=&quot;background-color: transparent;&quot;&gt;E01 cannot be marked ready for dispatch while its destination is blank.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="580" x="10" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="scLUNozHsB649Vy63F3a-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;AR-03 · Must&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Owner/source: &lt;/b&gt;Runner and destination keeper · W09-S02/S03&lt;/div&gt;&lt;div&gt;Every handoff identifies the next responsible role and the destination. The receiving keeper acknowledges receipt.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Design Element:&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Proposed check:&lt;/b&gt; A reviewer can follow N01 from desk to runner to East Records and locate the keeper’s acknowledgment.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Reason:&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="580" x="10" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="scLUNozHsB649Vy63F3a-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;AR-04 · Must&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Owner/source: &lt;/b&gt;Iona · W09-S02/S01&lt;/div&gt;&lt;div&gt;Show a request’s status and record who changed it and when. Preserve clarification history.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Design Element:&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Proposed check:&lt;/b&gt; The design distinguishes awaiting clarification, ready, in delivery and received (equivalent clear labels are allowed). E01 keeps its original issue and corrected details.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Reason:&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="530" x="10" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="scLUNozHsB649Vy63F3a-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;AR-05 · Must&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Owner/source:&lt;/b&gt; Iona and desk clerk · W09-S02/S03&lt;/div&gt;&lt;div&gt;Limit requester contact details to the desk role. Give the runner only the information needed for delivery.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Design Element:&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Proposed check:&lt;/b&gt; Label the information visible to each role. The runner’s slip or view excludes the requester contact.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Reason:&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="480" x="10" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="scLUNozHsB649Vy63F3a-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;AR-06 · Must&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Owner/source:&lt;/b&gt; Desk and runner representatives · W09-S02/S04&lt;/div&gt;&lt;div&gt;Use plain labels, legible text and written status/error messages. An interface supports keyboard navigation; color is supplementary.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Design Element:&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Proposed check:&lt;/b&gt; A reviewer can read the route and error without relying on color. A prototype labels control order and intended keyboard behavior; a process model describes how staff receive accessible instructions.&lt;/div&gt;&lt;div&gt;&lt;b&gt;Reason:&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="520" x="540" y="130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="w09-3" name="04 Walkthroughs">
+    <mxGraphModel dx="1288" dy="703" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;fontSize=26;fontStyle=1;align=left;verticalAlign=top;" value="CIT 140 Week 9 — 04 Walkthroughs" vertex="1">
+          <mxGeometry height="50" width="1000" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" parent="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=16;" value="N01: actual route / expected outcome / gap / revision or supported no-change. E01: route before and after supplied correction / outcome / gap / revision. Add assumptions, risks and next checks." vertex="1">
+          <mxGeometry height="130" width="1000" x="40" y="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
